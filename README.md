@@ -24,7 +24,7 @@ Settings → Pages → Deploy from a branch → `main` / `(root)`.
 ```text
 watch-picker/
 ├── index.html               # the picker (single file)
-├── catalog-with-where.json  # 47 titles + Watchmode US availability
+├── catalog-with-where.json  # 46 titles + Watchmode US availability
 ├── mood-packs.json          # 8 mood packs
 ├── .nojekyll
 ├── README.md
