@@ -27,6 +27,7 @@ watch-picker/
 ├── catalog-with-where.json  # 46 titles + Watchmode US availability
 ├── mood-packs.json          # 8 mood packs
 ├── .nojekyll
+├── .jj                      # jj (Jujutsu) repo data, local only, not part of the site
 ├── README.md
 └── CLAUDE.md                # agent handoff
 ```
